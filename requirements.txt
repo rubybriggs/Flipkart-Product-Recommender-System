@@ -1,0 +1,15 @@
+langchain>=0.3.0
+langchain-astradb
+langchain-huggingface
+langchain-groq
+langchain-community
+datasets
+pypdf
+python-dotenv
+pandas
+flask
+prometheus_client
+langchain-core
+langchain-text-splitters
+
+
